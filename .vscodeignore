@@ -21,3 +21,6 @@ scripts/
 .cirrus/
 .cirrus.star
 .cirrus.yml
+.worktrees/
+.claude/
+.sf/

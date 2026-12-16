@@ -1,3 +1,6 @@
+## 2.2.3
+* Bug fixes and plugin improvements
+
 ## 2.2.2
 * Improved error messages when organization access is restricted
 * Usage telemetry is now always disabled
